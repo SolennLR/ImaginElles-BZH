@@ -41,6 +41,20 @@ import mamanVaDanser2 from "../assets/FB_IMG_1794852205469.jpg";
 import mamanVaDanser3 from "../assets/FB_IMG_1794852213693.jpg";
 import beaujolaisImg from "../assets/IMG-20261116-WA0001.jpg";
 import aquarelleImg from "../assets/6c6b8630-df80-11f1-934a-239129e33fd4.jpg";
+import brunch1 from "../assets/FB_IMG_1795374430233.jpg";
+import brunch2 from "../assets/FB_IMG_1795374438879.jpg";
+import brunch3 from "../assets/FB_IMG_1795374458110.jpg";
+import brunch5 from "../assets/20261122_122018.jpg";
+import karaokeImg from "../assets/Soirée karaoké des marionnettes.png";
+import karaoke2Img from "../assets/Affiche de concert rétro éclatante.png";
+import Jeux1 from "../assets/20261121_160708.jpg";
+import Jeux2 from "../assets/20261121_161430.jpg";
+import Jeux3 from "../assets/20261121_161442.jpg";
+import Jeux4 from "../assets/20261121_161451.jpg";
+import Jeux5 from "../assets/20261122_002525.jpg";
+import Jeux6 from "../assets/20261121_185142.jpg";
+
+
 
 export const activities = [
     {
@@ -185,6 +199,34 @@ export const activities = [
             "❌ Annulé si météo trop mauvaise."
     },
     {
+        id: "karaoke-2026-12-18",
+        title: 'Activité musicale',
+        date: "2026-12-18",
+        description: 'Soirée karaoké',
+        cancelled: false,
+        cancellationReason: "",
+        color: '#FF8C00',
+        image: karaoke2Img,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Cécile",
+        who: "Ouvert à toutes les adhérentes",
+        when: "Vendredi 18 décembre 2026 à partir de 20h",
+        where: "PUB O'ROOF - 2 place du bas Pouldu - Guidel Plages",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/soiree-karaoke-du-18-12-2026",
+
+        details:
+            "Soirée Karaoké animée par Damlight56 \n" +
+            "Pas besoin de savoir chanter, ni d'avoir du talent... Juste l'envie de passer un bon moment ensemble. \n"+
+            "Pour celles qui préfèrent laisser le micro aux autres, vous pouvez simplement venir boire un verre, papoter et profiter de la soirée. \n"+
+            "Inscription de préférence avant mercredi 16 décembre afin de pouvoir réserver une table ensemble."
+    },
+    {
         id: "rando-2026-11-15",
         title: 'Randonnée',
         date: "2026-11-15",
@@ -261,6 +303,10 @@ export const activities = [
             // autre photo éventuellement
         ],
         archiveImages: [
+            brunch1,
+            brunch2,
+            brunch3,
+            brunch5,
             // photos ajoutées après l'activité
         ],
         referente : "Véro - Tél : 06 74 84 90 92",
@@ -310,6 +356,36 @@ export const activities = [
             "Chacune ramène ses boissons et son grignotage. \n"
     },
     {
+        id: "jeux-2026-12-21",
+        title: 'Activité jeux',
+        date: "2026-12-21",
+        description: 'Soirée belote',
+        cancelled: false,
+        cancellationReason: "",
+        color: "#24408E",
+        image: beloteImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Juliette - Tél : 06 09 27 55 56",
+        who: "Maximum 7 adhérentes - Tous niveaux ❌ S'il n'y a pas au moins 4 inscrites, la belote sera annulée.",
+        when: "Lundi 21 décembre 2026 - 19h à 23h",
+        where: "Chez Juju - St Ernan - Nostang",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/soiree-belote-du-21-12-2026",
+
+        details:
+            "Une ou plusieurs parties de belote dans un esprit de compétition amicale. \n" +
+            "\n" +
+            "Que vous soyez une As de la belote ou que vous souhaitiez simplement apprendre et vous amuser, venez partager un moment convivial autour des cartes. \n" +
+            "Pas besoin d'être une championne pour participer : l'essentiel est de passer une bonne soirée ! \n" +
+            "\n" +
+            "Chacune ramène ses boissons et son grignotage. \n"
+    },
+    {
         id: "jeux-2026-11-21",
         title: 'Activité jeux',
         date: "2026-11-21",
@@ -322,6 +398,12 @@ export const activities = [
             // autre photo éventuellement
         ],
         archiveImages: [
+            Jeux1,
+            Jeux2,
+            Jeux3,
+            Jeux4,
+            Jeux5,
+            Jeux6,
             // photos ajoutées après l'activité
         ],
         referente : "Sylvie / Nathalie - Tél : 06 50 23 77 97",
@@ -710,6 +792,36 @@ export const activities = [
             "\n" +
             "❌ Annulation en cas d'intempéries."
 
+    },
+    {
+        id: "karaoke-2026-12-19",
+        title: 'Activité spectacle',
+        date: "2026-12-19",
+        description: 'Soirée Karaoké Marionnettes',
+        cancelled: false,
+        cancellationReason: "",
+        color: '#E40303',
+        image: karaokeImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Juliette - Tél : 06 09 27 55 56",
+        who: "Ouvert à toutes les adhérentes",
+        when: "Samedi 19 décembre 2026 à partir de 19h",
+        where: "La Tavarn - Resto Bar Événements, 20 Rue de la Gare, 56700 Hennebont",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/soiree-karaoke-marionnettes-du-19-12-2026",
+
+        details:
+            "Un karaoké marionnettique complètement fou, pour chanter, manipuler… et lâcher prise.\n" +
+            "\n"+
+            "Luluknet, c’est un karaoké, mais en mieux! \n" +
+            " Un karaoké avec des marionnettes. Le plus grand karaoké marionnettique du monde (et sans doute le seul). \n" +
+            "Comme au camping, comme au Japon, comme à Pigalle : un joyeux mélange où tout peut arriver. Aux commandes, LuluKnet et son fidèle stagiaire sont là pour faire de cette soirée la plus belle soirée de votre vie. Ni plus, ni moins. \n"+
+            "Plus de 500 titres au choix, des marionnettes à manipuler et une ambiance survoltée. Ici, on chante, on joue, on se transforme, et surtout on ose se laisser aller. Une expérience collective, festive et débridée, où la scène devient un terrain de jeu pour toutes les voix.\n"
     },
     {
         id: "marche-2026-11-13",

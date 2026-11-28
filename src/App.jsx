@@ -13,6 +13,7 @@ import Association from "./pages/Association";
 import MentionsLegales from "./pages/MentionsLegales";
 import Confidentialite from "./pages/Confidentialite";
 import FAQ from "./pages/FAQ";
+import Contact from "./pages/Contact";
 
 
 export default function App() {
@@ -29,6 +30,7 @@ export default function App() {
                       <Route path="/activites" element={<Activites/>}/>
                       <Route path="/actu" element={<Actu />} />
                       <Route path="/adhesion" element={<Adhesion/>}/>
+                      <Route path="/contact" element={<Contact/>}/>
                       <Route path="/archives" element={<Archives/>}/>
                       <Route path="/mentions-legales" element={<MentionsLegales/>}/>
                       <Route path="/confidentialite" element={<Confidentialite/>}/>
