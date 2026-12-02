@@ -53,7 +53,9 @@ import Jeux3 from "../assets/20261121_161442.jpg";
 import Jeux4 from "../assets/20261121_161451.jpg";
 import Jeux5 from "../assets/20261122_002525.jpg";
 import Jeux6 from "../assets/20261121_185142.jpg";
-
+import Menu1 from "../assets/Menu1.jpg";
+import Menu2 from "../assets/Menu2.jpg";
+import Menu3 from "../assets/Menu3.jpg";
 
 
 export const activities = [
@@ -69,7 +71,10 @@ export const activities = [
         presentationImages: [
             reveillonImg1,
             reveillonImg2,
-            reveillonImg3
+            reveillonImg3,
+            Menu1,
+            Menu2,
+            Menu3,
             // autre photo éventuellement
         ],
         archiveImages: [
