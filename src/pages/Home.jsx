@@ -29,6 +29,7 @@ export default function Home() {
                 description="Imagin’Elles est une association pour les femmes dans le Pays de Lorient. Elle propose des activités, sorties et rencontres autour de la bienveillance, de la sororité et de la convivialité."
             />
 
+
             {/* HERO */}
             <section
                 className="py-10 px-6 flex flex-col items-center justify-center bg-gray-50 dark:bg-gray-800 text-center">
@@ -58,6 +59,7 @@ export default function Home() {
                     </Link>
                 </div>
             </section>
+
 
             {/* PRESENTATION */}
             <section className="py-10 px-6 max-w-4xl mx-auto text-center">

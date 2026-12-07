@@ -45,7 +45,7 @@ export default async function handler(req, res) {
                     subject: "Message venant du site internet",
 
                     htmlContent: `
-                        <h2>Nouvelle demande d'adhésion</h2>
+                        <h2>Message venant du site internet</h2>
 
                         <p>
                             <strong>Nom :</strong> ${nom}

@@ -14,9 +14,14 @@ export default function Activites() {
         return d;
     }, []);
 
-    // Activités à venir, triées par date
+    // Activités à venir, triées par date de début
     const upcomingActivities = activities
-        .filter((activity) => new Date(activity.date) >= today)
+        .filter((activity) => {
+            const dateFin = new Date(
+                `${activity.dateFin || activity.date}T00:00:00`
+            );
+            return dateFin >= today;
+        })
         .sort((a, b) => new Date(a.date) - new Date(b.date));
 
     return (

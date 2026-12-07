@@ -18,7 +18,12 @@ export default function Archives() {
 
     // 📦 filtrage des activités passées
     const archivedActivities = activities
-        .filter((activity) => new Date(activity.date) < today)
+        .filter((activity) => {
+            const dateFin = new Date(
+                `${activity.dateFin || activity.date}T00:00:00`
+            );
+            return dateFin >= today;
+        })
         .sort((a, b) => new Date(b.date) - new Date(a.date)); // du plus récent au plus ancien
 
     return (

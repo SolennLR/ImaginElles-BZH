@@ -56,6 +56,12 @@ import Jeux6 from "../assets/20261121_185142.jpg";
 import Menu1 from "../assets/Menu1.jpg";
 import Menu2 from "../assets/Menu2.jpg";
 import Menu3 from "../assets/Menu3.jpg";
+import nettoyage1 from "../assets/20261205_104828.jpg"
+import nettoyage3 from "../assets/20261205_110921.jpg"
+import nettoyage4 from "../assets/20261205_111000.jpg"
+import nettoyage5 from "../assets/20261205_111027.jpg"
+import nettoyage6 from "../assets/20261205_112923.jpg"
+import sculture1 from "../assets/sculture.jpg";
 
 
 export const activities = [
@@ -138,6 +144,33 @@ export const activities = [
             "🥂💃 CHIC, PAILLETTES & BONNE HUMEUR : QUE LA FÊTE COMMENCE !🤩"
     },
     {
+        id: "aquarelle-2026-12-12",
+        title: 'Atelier créatif',
+        date: "2026-12-12",
+        description: 'Aquarelle peinture en salle',
+        cancelled: false,
+        cancellationReason: "",
+        color: "#008026",
+        image: aquarelleImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Lise - Tél : 06 68 00 34 77",
+        who: "Maximum 10 adhérentes",
+        when: "Samedi 12 décembre 2026 - 10h00 à 12h00",
+        where: "Maison de l'association - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/atelier-aquarelle-du-12-12-2026",
+
+        details:
+            "Rdv à la maison des associations de Lorient - 5 place Louis Bonneaud - en salle 123 à 10h00 pour un atelier de création artistique autour de la peinture aquarelle. Durée : 2h00.\n" +
+            "\n" +
+            "Pour le matériel : prévoir quelques feuilles type Canson et un kit peinture aquarelle de chez Action font l'affaire."
+    },
+    {
         id: "marche-2026-11-27",
         title: 'Marche rapide',
         date: "2026-11-27",
@@ -184,6 +217,11 @@ export const activities = [
             // autre photo éventuellement
         ],
         archiveImages: [
+            nettoyage1,
+            nettoyage3,
+            nettoyage4,
+            nettoyage5,
+            nettoyage6,
             // photos ajoutées après l'activité
         ],
         referente : "Nathalie - Tél : 06 50 23 77 97",
@@ -218,7 +256,7 @@ export const activities = [
         archiveImages: [
             // photos ajoutées après l'activité
         ],
-        referente : "Cécile",
+        referente : "Cécile - Tél : 06 98 87 27 01",
         who: "Ouvert à toutes les adhérentes",
         when: "Vendredi 18 décembre 2026 à partir de 20h",
         where: "PUB O'ROOF - 2 place du bas Pouldu - Guidel Plages",
@@ -460,6 +498,37 @@ export const activities = [
             "En musique, et sous l'animation du maître de cérémonie chaque impro sera suivie par le vote du public !\n"
     },
     {
+        id: "impro-2027-03-20",
+        title: "Activité spectacle",
+        date: "2027-03-20",
+        description: "Match  d’impro Quimper - Lille",
+        cancelled: false,
+        cancellationReason: "",
+        color: "#24408E",
+        image: spectacleImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Sylvie",
+        who: "Ouvert à toutes, adhérentes et non adhérentes.",
+        when: "Samedi 20 mars 2027 - 20h30 à 22h30",
+        where: "Terrain Blanc - Boulevard de Bretagne 29000 Quimper",
+        price: "9€ plein, 7€ réduit, gratuit -12 ans",
+        helloasso: "https://www.billetweb.fr/match-dimprovisation-quimper-vs-lille",
+
+        details:
+            "Sylvie vous donne rendez-vous à 19h50 devant la salle à la MPT de Penhars.\n" +
+            "\n" +
+            "Le second  et dernier match de la saison se jouera face à la légendaire LILA de LILLE ! Devant un public de 260 personnes et la salle surchauffée (des bonnes ondes) du Terrain Blanc !\n" +
+            " \n" +
+            "On sort la patinoire, les maillots, l'arbitre aiguise les thèmes, donne du sifflet et joue sur les règles !\n" +
+            " \n" +
+            "En musique, et sous l'animation du maître de cérémonie chaque impro sera suivie par le vote du public !\n"
+    },
+    {
         id: "tapisserie-2026-10-29",
         title: 'Atelier créatif',
         date: "2026-10-29",
@@ -524,9 +593,9 @@ export const activities = [
             "Possibilité de déjeuner sur place si vous avez prévu votre repas."
     },
     {
-        id: "libre-2026-12-14",
+        id: "libre-2026-12-12",
         title: 'Activité libre',
-        date: "2026-12-14",
+        date: "2026-12-12",
         description: "Accueil, activité libre et échange de compétences",
         cancelled: false,
         cancellationReason: "",
@@ -540,7 +609,7 @@ export const activities = [
         ],
         referente : "Véro - Tél : 06 74 84 90 92",
         who: "Maximum 10 adhérentes.",
-        when: "Lundi 14 décembre 2026 - 9h30 à 17h30",
+        when: "Samedi 12 décembre 2026 - 14h00 à 17h00",
         where: "Maisons des associations - Lorient",
         price: "Gratuit",
         helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/atelier-tapisserie-du-14-12-2026",
@@ -548,11 +617,9 @@ export const activities = [
         details:
             "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
             "\n" +
-            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 123 à partir de 9h30 pour une journée, matinée ou après-midi d'atelier manuel libre... \n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 123 à partir de 14h00 pour une après-midi d'atelier manuel libre... \n" +
             "\n" +
-            "Couture, modelage, dessin... Apportez ce que vous voulez pour une journée de convivialité, de partage et d'échange. \n" +
-            "\n" +
-            "Possibilité de déjeuner sur place si vous avez prévu votre repas."
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour une après-midi de convivialité, de partage et d'échange. \n"
     },
     {
         id: "libre-2027-01-23",
@@ -676,12 +743,14 @@ export const activities = [
         id: "sculpture-2027-01-16",
         title: 'Atelier créatif',
         date: "2027-01-16",
-        description: 'Atelier modelage / sculpture',
+        dateFin: "2027-01-17",
+        description: 'Stage modelage / sculpture',
         cancelled: false,
         cancellationReason: "",
         color: "#008026",
         image: sculptureImg,
         presentationImages: [
+            sculture1,
             // autre photo éventuellement
         ],
         archiveImages: [
@@ -735,33 +804,6 @@ export const activities = [
 
         details:
             "Rdv à la maison des associations de Lorient - 5 place Louis Bonneaud - en salle 123 à 14h00 pour un atelier de création artistique autour de la peinture aquarelle. Durée : 3h00.\n" +
-            "\n" +
-            "Pour le matériel : prévoir quelques feuilles type Canson et un kit peinture aquarelle de chez Action font l'affaire."
-    },
-    {
-        id: "aquarelle-2026-12-12",
-        title: 'Atelier créatif',
-        date: "2026-12-12",
-        description: 'Aquarelle peinture en salle',
-        cancelled: false,
-        cancellationReason: "",
-        color: "#008026",
-        image: aquarelleImg,
-        presentationImages: [
-            // autre photo éventuellement
-        ],
-        archiveImages: [
-            // photos ajoutées après l'activité
-        ],
-        referente : "Lise - Tél : 06 68 00 34 77",
-        who: "Maximum 10 adhérentes",
-        when: "Samedi 12 décembre 2026 - 10h00 à 12h00",
-        where: "Maison de l'association - Lorient",
-        price: "Gratuit",
-        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/atelier-aquarelle-du-12-12-2026",
-
-        details:
-            "Rdv à la maison des associations de Lorient - 5 place Louis Bonneaud - en salle 123 à 10h00 pour un atelier de création artistique autour de la peinture aquarelle. Durée : 2h00.\n" +
             "\n" +
             "Pour le matériel : prévoir quelques feuilles type Canson et un kit peinture aquarelle de chez Action font l'affaire."
     },

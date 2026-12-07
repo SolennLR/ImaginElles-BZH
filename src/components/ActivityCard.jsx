@@ -1,6 +1,7 @@
 export default function ActivityCard({
                                          title,
                                          date,
+                                         dateFin,
                                          description,
                                          color,
                                          image,
@@ -8,7 +9,12 @@ export default function ActivityCard({
                                          onClick,
                                      }) {
 
-    const formattedDate = new Date(date).toLocaleDateString('fr-FR');
+    const formatDate = (value) =>
+        new Date(`${value}T00:00:00`).toLocaleDateString("fr-FR");
+
+    const formattedDate = dateFin
+        ? `${formatDate(date)} au ${formatDate(dateFin)}`
+        : formatDate(date);
 
     return (
         <div onClick={onClick} className="bg-gray-200 dark:bg-gray-800 text-gray-900 dark:text-gray-100 rounded-2xl shadow-lg p-6 cursor-pointer border border-gray-200 dark:border-gray-700 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
