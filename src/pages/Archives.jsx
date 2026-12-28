@@ -22,7 +22,7 @@ export default function Archives() {
             const dateFin = new Date(
                 `${activity.dateFin || activity.date}T00:00:00`
             );
-            return dateFin >= today;
+            return dateFin < today;
         })
         .sort((a, b) => new Date(b.date) - new Date(a.date)); // du plus récent au plus ancien
 

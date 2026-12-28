@@ -62,6 +62,7 @@ import nettoyage4 from "../assets/20261205_111000.jpg"
 import nettoyage5 from "../assets/20261205_111027.jpg"
 import nettoyage6 from "../assets/20261205_112923.jpg"
 import sculture1 from "../assets/sculture.jpg";
+import AccueilImg from "../assets/Accueil créatif et échange de compétences.jpg";
 
 
 export const activities = [
@@ -205,7 +206,7 @@ export const activities = [
     {
         id: "rando-2026-12-05",
         title: 'Balade nature et écoresponsable',
-        date: "2026-12-5",
+        date: "2026-12-05",
         description: 'Nettoyage de plage',
         cancelled: false,
         cancellationReason: "",
@@ -562,6 +563,64 @@ export const activities = [
             "Vous devez aussi prévoir un pique-nique pour le midi."
     },
     {
+        id: "libre-2027-01-12",
+        title: 'Activité libre',
+        date: "2027-01-12",
+        description: "Accueil, activité libre et échange de compétences",
+        cancelled: false,
+        cancellationReason: "",
+        color: "#008026",
+        image: AccueilImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Véro - Tél : 06 74 84 90 92",
+        who: "Maximum 10 adhérentes.",
+        when: "Mardi 12 janvier 2027 - 14h00 à 18h00",
+        where: "Maisons des associations - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/activite-libre-et-echange-de-competences-du-12-01-2027-2",
+
+        details:
+            "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
+            "\n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 123 à partir de 14h00 pour cet après-midi d'atelier manuel libre... \n" +
+            "\n" +
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour une journée de convivialité, de partage et d'échange."
+    },
+    {
+        id: "libre-2027-01-05",
+        title: 'Activité libre',
+        date: "2027-01-05",
+        description: "Accueil, activité libre et échange de compétences",
+        cancelled: false,
+        cancellationReason: "",
+        color: "#008026",
+        image: AccueilImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Véro - Tél : 06 74 84 90 92",
+        who: "Maximum 10 adhérentes.",
+        when: "Mardi 5 janvier 2027 - 14h00 à 18h00",
+        where: "Maisons des associations - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/activite-libre-et-echange-de-competences-du-5-01-2027",
+
+        details:
+            "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
+            "\n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 126 à partir de 14h00 pour cet après-midi d'atelier manuel libre... \n" +
+            "\n" +
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour une journée de convivialité, de partage et d'échange."
+    },
+    {
         id: "libre-2026-11-24",
         title: 'Activité libre',
         date: "2026-11-24",
@@ -773,6 +832,60 @@ export const activities = [
             "Vous devez apporter un carnet à dessin, crayon gris, gomme et un carton ou cageot pour transporter vos sculptures. Corinne fournit la terre et mise à disposition d'outils de modelage.\n" +
             "\n" +
             "Vous devez aussi prévoir un pique-nique pour le midi."
+    },
+    {
+        id: "aquarelle-2027-01-23",
+        title: 'Atelier créatif',
+        date: "2027-01-23",
+        description: 'Atelier Aquarelle peinture en salle',
+        cancelled: false,
+        cancellationReason: "",
+        color: "#008026",
+        image: aquarelleImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Lise - Tél : 06 68 00 34 77",
+        who: "Maximum 10 adhérentes",
+        when: "Samedi 23 janvier 2027 - 10h00 à 12h30",
+        where: "Maison de l'association - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/atelier-aquarelle-du-23-01-2027",
+
+        details:
+            "Rdv à la maison des associations de Lorient - 5 place Louis Bonneaud - en salle 123 à 10h00 pour un atelier de création artistique autour de la peinture aquarelle. Durée : 2h30.\n" +
+            "\n" +
+            "Pour le matériel : prévoir quelques feuilles type Canson et un kit peinture aquarelle de chez Action font l'affaire."
+    },
+    {
+        id: "aquarelle-2027-02-11",
+        title: 'Atelier créatif',
+        date: "2027-02-11",
+        description: 'Atelier Aquarelle peinture en salle',
+        cancelled: false,
+        cancellationReason: "",
+        color: "#008026",
+        image: aquarelleImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Lise - Tél : 06 68 00 34 77",
+        who: "Maximum 10 adhérentes",
+        when: "Jeudi 11 février 2027 - 17h30 à 20h00",
+        where: "Maison de l'association - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/atelier-aquarelle-du-11-02-2027",
+
+        details:
+            "Rdv à la maison des associations de Lorient - 5 place Louis Bonneaud - en salle 123 à 17h30 pour un atelier de création artistique autour de la peinture aquarelle. Durée : 2h30.\n" +
+            "\n" +
+            "Pour le matériel : prévoir quelques feuilles type Canson et un kit peinture aquarelle de chez Action font l'affaire."
     },
     {
         id: "aquarelle-2026-11-13",
