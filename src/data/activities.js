@@ -63,6 +63,7 @@ import nettoyage5 from "../assets/20261205_111027.jpg"
 import nettoyage6 from "../assets/20261205_112923.jpg"
 import sculture1 from "../assets/sculture.jpg";
 import AccueilImg from "../assets/Accueil créatif et échange de compétences.jpg";
+import GaletteImg from "../assets/Galette dorée et couronne festive.jpg";
 
 
 export const activities = [
@@ -143,6 +144,33 @@ export const activities = [
             "✨ Alors, qui vient faire briller cette dernière soirée de 2026 et débuter 2027 avec nous ?\n" +
             "\n" +
             "🥂💃 CHIC, PAILLETTES & BONNE HUMEUR : QUE LA FÊTE COMMENCE !🤩"
+    },
+    {
+        id: "aquarelle-2027-01-23",
+        title: 'Atelier créatif',
+        date: "2027-01-23",
+        description: 'Atelier Aquarelle peinture en salle',
+        cancelled: false,
+        cancellationReason: "",
+        color: "#FF8C00",
+        image: aquarelleImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Lise - Tél : 06 68 00 34 77",
+        who: "Maximum 10 adhérentes",
+        when: "Samedi 23 janvier 2027 - 10h00 à 12h30",
+        where: "Maison de l'association - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/atelier-aquarelle-du-23-01-2027",
+
+        details:
+            "Rdv à la maison des associations de Lorient - 5 place Louis Bonneaud - en salle 123 à 10h00 pour un atelier de création artistique autour de la peinture aquarelle. Durée : 2h30.\n" +
+            "\n" +
+            "Pour le matériel : prévoir quelques feuilles type Canson et un kit peinture aquarelle de chez Action font l'affaire."
     },
     {
         id: "aquarelle-2026-12-12",
@@ -563,6 +591,180 @@ export const activities = [
             "Vous devez aussi prévoir un pique-nique pour le midi."
     },
     {
+        id: "libre-2027-02-16",
+        title: 'Activité libre',
+        date: "2027-02-16",
+        description: "Accueil, activité libre et échange de compétences",
+        cancelled: false,
+        cancellationReason: "",
+        color: "#008026",
+        image: AccueilImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Véro - Tél : 06 74 84 90 92",
+        who: "Maximum 10 adhérentes.",
+        when: "Mardi 16 février 2027 - 14h00 à 17h00",
+        where: "Maisons des associations - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/activite-libre-et-echange-de-competences-du-16-02-2027",
+
+        details:
+            "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
+            "\n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 126 à partir de 14h00 pour un après-midi d'atelier manuel libre... \n" +
+            "\n" +
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour un moment de convivialité, de partage et d'échange."
+    },
+    {
+        id: "libre-2027-02-23",
+        title: 'Activité libre',
+        date: "2027-02-23",
+        description: "Accueil, activité libre et échange de compétences",
+        cancelled: false,
+        cancellationReason: "",
+        color: "#008026",
+        image: AccueilImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Véro - Tél : 06 74 84 90 92",
+        who: "Maximum 10 adhérentes.",
+        when: "Mardi 23 février 2027 - 14h00 à 17h00",
+        where: "Maisons des associations - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/activite-libre-et-echange-de-competences-du-23-02-2027",
+
+        details:
+            "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
+            "\n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 126 à partir de 14h00 pour un après-midi d'atelier manuel libre... \n" +
+            "\n" +
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour un moment de convivialité, de partage et d'échange."
+    },
+    {
+        id: "libre-2027-02-02",
+        title: 'Activité libre',
+        date: "2027-02-02",
+        description: "Accueil, activité libre et échange de compétences",
+        cancelled: false,
+        cancellationReason: "",
+        color: "#008026",
+        image: AccueilImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Véro - Tél : 06 74 84 90 92",
+        who: "Maximum 10 adhérentes.",
+        when: "Mardi 2 février 2027 - 14h00 à 17h00",
+        where: "Maisons des associations - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/activite-libre-et-echange-de-competences-du-2-02-2027",
+
+        details:
+            "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
+            "\n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 126 à partir de 14h00 pour un après-midi d'atelier manuel libre... \n" +
+            "\n" +
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour un moment de convivialité, de partage et d'échange."
+    },
+    {
+        id: "libre-2027-02-09",
+        title: 'Activité libre',
+        date: "2027-02-09",
+        description: "Accueil, activité libre et échange de compétences",
+        cancelled: false,
+        cancellationReason: "",
+        color: "#008026",
+        image: AccueilImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Véro - Tél : 06 74 84 90 92",
+        who: "Maximum 10 adhérentes.",
+        when: "Mardi 9 février 2027 - 14h00 à 17h00",
+        where: "Maisons des associations - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/activite-libre-et-echange-de-competences-du-09-02-2027",
+
+        details:
+            "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
+            "\n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 126 à partir de 14h00 pour un après-midi d'atelier manuel libre... \n" +
+            "\n" +
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour un moment de convivialité, de partage et d'échange."
+    },
+    {
+        id: "libre-2027-01-26",
+        title: 'Activité libre',
+        date: "2027-01-26",
+        description: "Accueil, activité libre et échange de compétences",
+        cancelled: false,
+        cancellationReason: "",
+        color: "#008026",
+        image: AccueilImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Véro - Tél : 06 74 84 90 92",
+        who: "Maximum 10 adhérentes.",
+        when: "Mardi 26 janvier 2027 - 14h00 à 18h00",
+        where: "Maisons des associations - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/activite-libre-et-echange-de-competences-du-26-01-2027",
+
+        details:
+            "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
+            "\n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 126 à partir de 14h00 pour un après-midi d'atelier manuel libre... \n" +
+            "\n" +
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour un moment de convivialité, de partage et d'échange."
+    },
+    {
+        id: "libre-2027-01-19",
+        title: 'Activité libre',
+        date: "2027-01-19",
+        description: "Accueil, activité libre et échange de compétences",
+        cancelled: false,
+        cancellationReason: "",
+        color: "#008026",
+        image: AccueilImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Véro - Tél : 06 74 84 90 92",
+        who: "Maximum 10 adhérentes.",
+        when: "Mardi 19 janvier 2027 - 14h00 à 18h00",
+        where: "Maisons des associations - Lorient",
+        price: "Gratuit",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/activite-libre-et-echange-de-competences-du-19-01-2027",
+
+        details:
+            "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
+            "\n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 126 à partir de 14h00 pour un après-midi d'atelier manuel libre... \n" +
+            "\n" +
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour un moment de convivialité, de partage et d'échange."
+    },
+    {
         id: "libre-2027-01-12",
         title: 'Activité libre',
         date: "2027-01-12",
@@ -587,9 +789,9 @@ export const activities = [
         details:
             "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
             "\n" +
-            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 123 à partir de 14h00 pour cet après-midi d'atelier manuel libre... \n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 123 à partir de 14h00 pour un après-midi d'atelier manuel libre... \n" +
             "\n" +
-            "Couture, modelage, dessin... Apportez ce que vous voulez pour une journée de convivialité, de partage et d'échange."
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour un moment de convivialité, de partage et d'échange."
     },
     {
         id: "libre-2027-01-05",
@@ -616,9 +818,9 @@ export const activities = [
         details:
             "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
             "\n" +
-            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 126 à partir de 14h00 pour cet après-midi d'atelier manuel libre... \n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 126 à partir de 14h00 pour un après-midi d'atelier manuel libre... \n" +
             "\n" +
-            "Couture, modelage, dessin... Apportez ce que vous voulez pour une journée de convivialité, de partage et d'échange."
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour un moment de convivialité, de partage et d'échange."
     },
     {
         id: "libre-2026-11-24",
@@ -688,7 +890,7 @@ export const activities = [
         cancelled: false,
         cancellationReason: "",
         color: "#008026",
-        image: modelageImg,
+        image: AccueilImg,
         presentationImages: [
             // autre photo éventuellement
         ],
@@ -697,7 +899,7 @@ export const activities = [
         ],
         referente : "Véro - Tél : 06 74 84 90 92",
         who: "Maximum 10 adhérentes.",
-        when: "Samedi 23 janvier 2027 - 9h30 à 17h30",
+        when: "Samedi 23 janvier 2027 - 14h0 à 18h00",
         where: "Maisons des associations - Lorient",
         price: "Gratuit",
         helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/atelier-tapisserie-du-23-01-2027",
@@ -705,11 +907,9 @@ export const activities = [
         details:
             "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
             "\n" +
-            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 123 à partir de 9h30 pour une journée, matinée ou après-midi d'atelier manuel libre... \n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 123 à partir de 14h00 pour un après-midi d'atelier manuel libre... \n" +
             "\n" +
-            "Couture, modelage, dessin... Apportez ce que vous voulez pour une journée de convivialité, de partage et d'échange. \n" +
-            "\n" +
-            "Possibilité de déjeuner sur place si vous avez prévu votre repas."
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour un moment de convivialité, de partage et d'échange."
     },
     {
         id: "libre-2027-02-11",
@@ -719,7 +919,7 @@ export const activities = [
         cancelled: false,
         cancellationReason: "",
         color: "#008026",
-        image: modelageImg,
+        image: AccueilImg,
         presentationImages: [
             // autre photo éventuellement
         ],
@@ -728,7 +928,7 @@ export const activities = [
         ],
         referente : "Véro - Tél : 06 74 84 90 92",
         who: "Maximum 10 adhérentes.",
-        when: "Jeudi 11 février 2027 - 9h30 à 17h30",
+        when: "Jeudi 11 février 2027 - 14h00 à 17h00",
         where: "Maisons des associations - Lorient",
         price: "Gratuit",
         helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/atelier-tapisserie-du-11-02-2027",
@@ -736,11 +936,9 @@ export const activities = [
         details:
             "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
             "\n" +
-            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 123 à partir de 9h30 pour une journée, matinée ou après-midi d'atelier manuel libre... \n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 123 à partir de 14h00 pour un après-midi d'atelier manuel libre... \n" +
             "\n" +
-            "Couture, modelage, dessin... Apportez ce que vous voulez pour une journée de convivialité, de partage et d'échange. \n" +
-            "\n" +
-            "Possibilité de déjeuner sur place si vous avez prévu votre repas."
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour un moment de convivialité, de partage et d'échange."
     },
     {
         id: "libre-2027-03-12",
@@ -767,11 +965,9 @@ export const activities = [
         details:
             "PARTAGE DE COMPETENCES, DE LOISIRS, DE PASSION... \n" +
             "\n" +
-            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 123 à partir de 9h30 pour une journée, matinée ou après-midi d'atelier manuel libre... \n" +
+            "Venez nous retrouver à la Maison des Associations de Lorient - 5 place Louis Bonneaud - en salle 123 à partir de 9h30 pour un après-midi d'atelier manuel libre... \n" +
             "\n" +
-            "Couture, modelage, dessin... Apportez ce que vous voulez pour une journée de convivialité, de partage et d'échange. \n" +
-            "\n" +
-            "Possibilité de déjeuner sur place si vous avez prévu votre repas."
+            "Couture, modelage, dessin... Apportez ce que vous voulez pour un moment de convivialité, de partage et d'échange."
     },
     {
         id: "libre-2026-09-24",
@@ -806,7 +1002,7 @@ export const activities = [
         description: 'Stage modelage / sculpture',
         cancelled: false,
         cancellationReason: "",
-        color: "#008026",
+        color: "#E40303",
         image: sculptureImg,
         presentationImages: [
             sculture1,
@@ -834,40 +1030,13 @@ export const activities = [
             "Vous devez aussi prévoir un pique-nique pour le midi."
     },
     {
-        id: "aquarelle-2027-01-23",
-        title: 'Atelier créatif',
-        date: "2027-01-23",
-        description: 'Atelier Aquarelle peinture en salle',
-        cancelled: false,
-        cancellationReason: "",
-        color: "#008026",
-        image: aquarelleImg,
-        presentationImages: [
-            // autre photo éventuellement
-        ],
-        archiveImages: [
-            // photos ajoutées après l'activité
-        ],
-        referente : "Lise - Tél : 06 68 00 34 77",
-        who: "Maximum 10 adhérentes",
-        when: "Samedi 23 janvier 2027 - 10h00 à 12h30",
-        where: "Maison de l'association - Lorient",
-        price: "Gratuit",
-        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/atelier-aquarelle-du-23-01-2027",
-
-        details:
-            "Rdv à la maison des associations de Lorient - 5 place Louis Bonneaud - en salle 123 à 10h00 pour un atelier de création artistique autour de la peinture aquarelle. Durée : 2h30.\n" +
-            "\n" +
-            "Pour le matériel : prévoir quelques feuilles type Canson et un kit peinture aquarelle de chez Action font l'affaire."
-    },
-    {
         id: "aquarelle-2027-02-11",
         title: 'Atelier créatif',
         date: "2027-02-11",
         description: 'Atelier Aquarelle peinture en salle',
         cancelled: false,
         cancellationReason: "",
-        color: "#008026",
+        color: "#FF8C00",
         image: aquarelleImg,
         presentationImages: [
             // autre photo éventuellement
@@ -1315,6 +1484,41 @@ export const activities = [
             "L'occasion de faire connaissance, de créer du lien et de passer un agréable moment ensemble. Tout simplement.\n" +
             "\n" +
             "Au plaisir de se retrouver bientôt.\n" +
+            "\n" +
+            "L'équipe Imagin'Elles."
+    },
+    {
+        id: "conviviale-2027-01-15",
+        title: "Soirée",
+        date: "2027-01-15",
+        description: "Les galettes de la Duchesse",
+        cancelled: false,
+        cancellationReason: "",
+        color: "#24408E",
+        image: GaletteImg,
+        presentationImages: [
+            // autre photo éventuellement
+        ],
+        archiveImages: [
+            // photos ajoutées après l'activité
+        ],
+        referente : "Juliette, Monique et Véro",
+        who: "Ouvert à toutes les adhérentes et non adhérentes",
+        when: "Vendredi 15 janvier 2027 - de 19h à 1h",
+        where: "Sur le bassin Lorientais",
+        price: "5 €",
+        helloasso: "https://www.helloasso.com/associations/imagin-elles/evenements/les-galettes-de-la-duchesse-du-15-01-2027",
+
+        details:
+            "👑 Les Galettes de la Duchesse 👑\n" +
+            "\n" +
+            "Qui sera la reine de la soirée ?\n" +
+            "\n" +
+            "Venez partager un moment gourmand et convivial autour de la traditionnelle galette des rois !\n" +
+            "\n" +
+            "Au programme : dégustation de délicieuses galettes, bonne humeur et échanges… Peut-être aurez-vous la chance de découvrir la fève et de porter la couronne !\n" +
+            "\n" +
+            "Une soirée placée sous le signe du partage, de la gourmandise et de la convivialité.\n" +
             "\n" +
             "L'équipe Imagin'Elles."
     },
